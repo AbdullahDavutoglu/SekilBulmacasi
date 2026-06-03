@@ -1,0 +1,14 @@
+{
+  "installCommand": "pnpm install --no-frozen-lockfile",
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://gnvnhgitqdbozdurazha.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_mxikWND94dY4mtpRRv_T4w_MUClubaj",
+    "SUPABASE_SERVICE_ROLE_KEY": "",
+    "VITE_SUPABASE_URL": "https://gnvnhgitqdbozdurazha.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "sb_publishable_mxikWND94dY4mtpRRv_T4w_MUClubaj",
+    "VITE_GOOGLE_CLIENT_ID": "1065078894672-rmp5kp8vfjns5rn9kp5psfp16g691043.apps.googleusercontent.com",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback",
+    "FULLSTACK_PROJECT_REF": "gnvnhgitqdbozdurazha",
+    "FULLSTACK_RESTORE_API_URL": "https://designarena.ai/api/fullstack-restore"
+  }
+}
